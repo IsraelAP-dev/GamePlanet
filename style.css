@@ -1,0 +1,241 @@
+/* ------------------------- */
+/*     ESTILO GENERAL        */
+/* ------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap');
+
+:root{
+    --bg:#0d0d1a;
+    --panel:#162447;
+    --accent:#00eaff;
+    --muted:#9ab3f5;
+    --primary:#1f4068;
+    --danger:#ff004c;
+    --card:#10121a;
+}
+
+*{box-sizing:border-box}
+body {
+    background: linear-gradient(135deg,#07071a 0%, #0d1b2a 100%);
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing:antialiased;
+}
+
+/* Contenedores generales de formularios */
+.form-container {
+    width: 480px;
+    background: linear-gradient(180deg, rgba(22,36,71,0.9), rgba(12,18,33,0.9));
+    padding: 28px;
+    margin: 48px auto;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.03);
+    box-shadow: 0 8px 30px rgba(2,6,23,0.6), 0 0 20px rgba(0,234,255,0.03) inset;
+}
+
+.form-container h2, .form-container h1 {
+    text-align: center;
+    margin-bottom: 18px;
+    color: var(--accent);
+    font-family: 'Press Start 2P', cursive;
+    letter-spacing: 1px;
+    font-size: 20px;
+}
+
+/* Mensajes */
+.mensaje{
+    background: rgba(0,0,0,0.35);
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    text-align:center;
+}
+
+/* Inputs y selects */
+input[type="text"], input[type="number"], select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 14px;
+    font-size: 15px;
+    background: rgba(255,255,255,0.06);
+    color: #000;
+    outline: none;
+}
+
+.input-corto { width: 60%; display:inline-block; margin-right:8px; }
+
+button.btn {
+    width: 100%;
+    background: linear-gradient(90deg,var(--primary), #0e63f2);
+    padding: 12px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: 0.18s transform, 0.18s box-shadow;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+button.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.5), 0 0 12px rgba(0,198,255,0.12);
+}
+
+/* Danger button */
+.btn-danger, .accion-delete {
+    background: linear-gradient(90deg,var(--danger), #ff2d6d);
+    color: white;
+    border-radius: 8px;
+    padding: 8px 12px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-accion { display:inline-block; margin-right:8px; padding:8px 12px; border-radius:8px; background: rgba(255,255,255,0.04); text-decoration:none; color:#fff; }
+
+/* Botón regresar */
+.btn-regresar {
+    display: inline-block;
+    text-align: center;
+    margin-top: 18px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.btn-regresar:hover {
+    color: #ffffff;
+}
+
+/* ------------------------- */
+/*     ESTILO DEL MENÚ       */
+/* ------------------------- */
+.menu-container {
+    width: 420px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.titulo-menu {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: var(--accent);
+    font-family: 'Press Start 2P', cursive;
+}
+
+.subtitulo {
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-vertical a {
+    background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    padding: 14px;
+    text-decoration: none;
+    color: white;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.18s transform, 0.18s box-shadow;
+    border: 1px solid rgba(255,255,255,0.03);
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.menu-vertical a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.55), 0 0 20px rgba(0,234,255,0.06);
+}
+
+/* ------------------------- */
+/*     TABLAS (listar.php)   */
+/* ------------------------- */
+.tabla-container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: linear-gradient(180deg, rgba(16,18,26,0.95), rgba(12,14,22,0.95));
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.03);
+    box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.tabla th {
+    background: linear-gradient(90deg,var(--primary), #254a8f);
+    padding: 12px;
+    color: white;
+    text-align:center;
+}
+
+.tabla td {
+    background: rgba(255,255,255,0.95);
+    padding: 10px;
+    color: #121212;
+    text-align: center;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.tabla tr:nth-child(even) td {
+    background: #f2f2f2;
+}
+
+/* acciones */
+.acciones-td a { margin:0 6px; text-decoration:none; color:inherit; padding:6px; border-radius:6px; }
+.accion-edit { background: rgba(0,234,255,0.08); color: var(--accent); padding:6px 10px; }
+.accion-delete { background: rgba(255,0,76,0.08); color: var(--danger); padding:6px 10px; }
+
+/* Resultado card */
+.resultado-card {
+    background: rgba(255,255,255,0.03);
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+/* Responsive */
+@media (max-width:600px) {
+    .form-container, .menu-container { width: 92%; margin: 25px auto; }
+    .tabla-container { width: 96%; margin: 20px auto; }
+    .input-corto { width: 100%; display:block; margin-bottom:8px; }
+}
+.acciones-td a {
+    color: #1f2933; /* visible siempre */
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+
+.acciones-td a:hover {
+    color: #000;
+    /* CORRECCIÓN SELECTS (Consola y Género) */
+select {
+    color: #ffffff;              /* texto visible */
+    background-color: rgba(255,255,255,0.06);
+}
+
+select option {
+    color: #000000;              /* texto negro dentro del dropdown */
+    background-color: #ffffff;   /* fondo blanco */
+}
+
+}
